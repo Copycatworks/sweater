@@ -1,5 +1,5 @@
-// The trim across the top of the page: a band of Fair Isle knitting in the jacket's own two
-// wools, made with the same stitches the jacket is drawn with (knit.js).
+// The trim across the top of the page: a band of Fair Isle knitting in the sweater's own two
+// wools, made with the same stitches the sweater is drawn with (knit.js).
 
 import { CONFIG } from './config.js';
 import { knitInto, stitchTable } from './knit.js';

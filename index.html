@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Edit my Christmas sweater!</title>
-  <meta name="description" content="Draw on this jacket and it shows up on the same jacket in VRChat a few seconds later.">
+  <meta name="description" content="Draw on this sweater and it shows up on the same sweater in VRChat a few seconds later.">
   <meta name="theme-color" content="#c4161c">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c4161c'/%3E%3Cpath d='M16 5v22M6.5 10.5l19 11M6.5 21.5l19-11M13 6.5l3 3 3-3M13 25.5l3-3 3 3' fill='none' stroke='%23f6f1e7' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
@@ -18,16 +18,16 @@
     <header class="top">
       <div>
         <h1>Edit my Christmas sweater!</h1>
-        <p class="lede">Somebody is wearing this jacket in VRChat. Whatever you draw on it here shows up on it there a few seconds later.</p>
+        <p class="lede">Somebody is wearing this sweater in VRChat. Whatever you draw on it here shows up on it there a few seconds later.</p>
       </div>
       <p id="status" class="status" data-state="connecting" role="status">Connecting…</p>
     </header>
 
     <section class="stage" aria-label="Avatar">
-      <canvas id="view3d" class="view3d" aria-label="3D model of the avatar. Drag on the jacket to draw, drag elsewhere to turn the model."></canvas>
+      <canvas id="view3d" class="view3d" aria-label="3D model of the avatar. Drag on the sweater to draw, drag elsewhere to turn the model."></canvas>
       <div id="flat" class="flat" hidden>
         <div class="sheet">
-          <canvas id="print" class="print" width="1024" height="1024" aria-label="Flat view of the jacket's surface"></canvas>
+          <canvas id="print" class="print" width="1024" height="1024" aria-label="Flat view of the sweater's surface"></canvas>
           <canvas id="mask" class="mask" width="1024" height="1024" aria-hidden="true"></canvas>
         </div>
       </div>
@@ -36,7 +36,7 @@
         <button type="button" id="viewShirt" aria-pressed="true">Avatar</button>
         <button type="button" id="viewFlat" aria-pressed="false">Flat</button>
       </div>
-      <p id="hint" class="hint">Drag on the jacket to draw. Drag elsewhere, or right-drag, to turn. Scroll to zoom.</p>
+      <p id="hint" class="hint">Drag on the sweater to draw. Drag elsewhere, or right-drag, to turn. Scroll to zoom.</p>
     </section>
 
     <aside class="tools" aria-label="Painting tools">

@@ -225,7 +225,7 @@ const view = createModelView(document.getElementById('view3d'), printCanvas, {
 });
 
 // In the flat view, grey out the parts of the canvas that are not on the
-// jacket. They can still be drawn on; it just never shows anywhere.
+// sweater. They can still be drawn on; it just never shows anywhere.
 view.ready.then(() => {
   const mask = document.getElementById('mask');
   mask.width = printCanvas.width;
@@ -277,9 +277,9 @@ printCanvas.addEventListener('pointerleave', () => {
 });
 
 function showHint() {
-  if (state.view === 'flat') hint.textContent = 'The pieces of the jacket, laid flat. The grey parts are not on the jacket.';
-  else if (state.tool === 'stamp') hint.textContent = 'Click on the jacket to stamp a snowflake. Drag elsewhere to turn. Scroll to zoom.';
-  else hint.textContent = 'Drag on the jacket to draw. Drag elsewhere, or right-drag, to turn. Scroll to zoom.';
+  if (state.view === 'flat') hint.textContent = 'The pieces of the sweater, laid flat. The grey parts are not on the sweater.';
+  else if (state.tool === 'stamp') hint.textContent = 'Click on the sweater to stamp a snowflake. Drag elsewhere to turn. Scroll to zoom.';
+  else hint.textContent = 'Drag on the sweater to draw. Drag elsewhere, or right-drag, to turn. Scroll to zoom.';
 }
 
 function selectView(name) {
@@ -386,7 +386,7 @@ window.addEventListener('keydown', (event) => {
 const statusElement = document.getElementById('status');
 const STATUS_TEXT = {
   connecting: 'Connecting…',
-  live: 'Live: your drawing goes to the jacket',
+  live: 'Live: your drawing goes to the sweater',
   retrying: 'Connection lost. Trying again…',
   practice: 'Practice mode: drawings stay in this browser',
 };

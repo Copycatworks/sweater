@@ -1,0 +1,10 @@
+# Only the drawing page is in this repository: GitHub Pages serves it at
+# https://copycat.works/sweater/. The relay, the Unity files, the tools and
+# the README stay on the PC that runs VRChat.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/css/
+!/js/
+!/models/
